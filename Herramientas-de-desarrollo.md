@@ -1,3 +1,15 @@
+## Bower
+
+Bower es un gestor de paquetes. Si alguna vez has usado apt-get, npm, pip o gem, felicidades, ya sabes lo que es un gestor de paquetes. 
+
+Lo que hace a Bower diferente del resto es que es un gestor de paquetes para el front-end, algo impensable hasta hace apenas dos años.
+
+Con Bower podemos gestionar cómodamente las dependencias de nuestro proyecto desde la shell. Se acabaron los días en que tenías que ir visitando una por una las webs de tus bibliotecas JavaScript/CSS favoritas para comprobar o descargar la última versión de las mismas.
+
+### Instalación
+
+npm install -g bower
+
 ## GULP.JS
 
 Gulp.js es un build system(sistema de construcción) que permite automatizar tareas comunes de desarrollo, tales como la minificación de código JavaScript, recarga del navegador, compresión de imágenes, validación de sintaxis de código y un sin fin de tareas más.
