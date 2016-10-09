@@ -10,11 +10,17 @@ Con Bower podemos gestionar cómodamente las dependencias de nuestro proyecto de
 
 npm install -g bower
 
-### Crear archivo bower
+#### Crear archivo bower
 
 bower init 
 
 ![bower init](https://github.com/rodwyn/frontend-exercises/blob/master/wiki_images/Captura%20de%20pantalla%20de%202016-10-08%2021:55:59.png?raw=true)
+
+#### Instalar dependencias 
+
+bower install angularjs bootstrap font-awesome --save
+
+![bower install](https://github.com/rodwyn/frontend-exercises/blob/master/wiki_images/Captura%20de%20pantalla%20de%202016-10-08%2022:03:18.png?raw=true)
 
 ## GULP.JS
 
